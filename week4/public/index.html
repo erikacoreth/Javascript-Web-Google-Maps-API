@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>
+            Erika Coreth's Web Page
+        </title>
+        <meta charset="utf-8">
+        <meta name="description" content="Erika's coding site">
+        <meta name="author" content="Erika Coreth">
+        <link rel="stylesheet" href="style.css">
+        <style>
+            /* Internal style */
+            h2 {
+                color: pink;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 style="text-align: center;">Erika's Coding Site</h1>
+        <p>This is the <em>best</em> and <strong>slayest</strong>
+            web page you will ever see.</p>
+        <p>Starting a new paragraph to show that I know how to do that!</p>
+        <h2>Hello It's Erika's World!</h2>
+        <div class="content-container">
+            <section id="weather">
+                <h2>Weather Forecast</h2>
+                <p>This weather data is based on output from Week 2's REST API project.</p>
+                <div class="weather-information">
+                    <p><strong>Coordinates:</strong> (40.7128, -74.0060)</p>
+                    <p><strong>Office:</strong> OKX</p>
+                    <p><strong>Grid:</strong> (33, 35)</p>
+                </div>
+
+                <hr>
+
+                <div class="weather-day">
+                    <h3>Today</h3>
+                    <p><strong>Temperature:</strong> 50°F</p>
+                    <p><strong>Wind:</strong> 18 mph W</p>
+                    <p><strong>Forecast:</strong> Chance Rain Showers</p>
+                </div>
+
+                <div class="weather-day">
+                    <h3>Tonight</h3>
+                    <p><strong>Temperature:</strong> 41°F</p>
+                    <p><strong>Wind:</strong> 15 mph W</p>
+                    <p><strong>Forecast:</strong> Mostly Clear</p>
+                </div>
+
+                <div class="weather-day">
+                    <h3>Friday</h3>
+                    <p><strong>Temperature:</strong> 48°F</p>
+                    <p><strong>Wind:</strong> 15 mph NW</p>
+                    <p><strong>Forecast:</strong> Mostly Sunny</p>
+                </div>
+
+                <div class="weather-day">
+                    <h3>Friday Night</h3>
+                    <p><strong>Temperature:</strong> 35°F</p>
+                    <p><strong>Wind:</strong> 8 to 13 mph NW</p>
+                    <p><strong>Forecast:</strong> Partly Cloudy</p>
+                </div>
+
+                <div class="weather-day">
+                    <h3>Saturday</h3>
+                    <p><strong>Temperature:</strong> 51°F</p>
+                    <p><strong>Wind:</strong> 7 to 10 mph W</p>
+                    <p><strong>Forecast:</strong> Mostly Sunny</p>
+                </div>
+            </section>
+
+            <section id="coordinates">
+                <h2>Enter Coordinates</h2>
+
+                <div class="coordinate-input">
+                    <label for="latitude"><strong>Latitude:</strong></label>
+                    <input type="text" id="latitude" name="latitude" placeholder="Enter Latitude">
+                </div>
+
+                <div class="coordinate-input">
+                    <label for="longitude"><strong>Longitude:</strong></label>
+                    <input type="text" id="longitude" name="longitude" placeholder="Enter Longitude">
+
+                </div>
+
+                <button id="get-weather-button">Get Weather Forecast</button>
+
+            </section>
+        </div>
+
+        <p>
+            <a href="https://www.weather.gov" target="_blank">Visit the National Weather Service</a>
+        </p>
+    </body>
+</html>
