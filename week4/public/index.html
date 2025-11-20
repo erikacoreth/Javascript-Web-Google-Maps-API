@@ -11,16 +11,12 @@
         <style>
             /* Internal style */
             h2 {
-                color: pink;
+                color: black;
             }
         </style>
     </head>
     <body>
-        <h1 style="text-align: center;">Erika's Coding Site</h1>
-        <p>This is the <em>best</em> and <strong>slayest</strong>
-            web page you will ever see.</p>
-        <p>Starting a new paragraph to show that I know how to do that!</p>
-        <h2>Hello It's Erika's World!</h2>
+        <div id="map" style="height: 400px; width: 100%;"></div>
         <div class="content-container">
             <section id="weather">
                 <h2>Weather Forecast</h2>
@@ -87,6 +83,13 @@
 
             </section>
         </div>
+
+        <script src="index.js"></script>
+
+        <script async
+            src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCJezzRasjIGh2oBY97fIe03Bw8soFWjrI&loading=async&libraries=maps&callback=initMap">
+        </script>
+
 
         <p>
             <a href="https://www.weather.gov" target="_blank">Visit the National Weather Service</a>
