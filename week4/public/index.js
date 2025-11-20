@@ -13,17 +13,21 @@ async function initMap() {
   });
 
   infoWindow.open(map);
-  // Configure the click listener.
+
+  
   map.addListener("click", (mapsMouseEvent) => {
-    // Close the current InfoWindow.
+    const coords = mapsMouseEvent.latLng.toJSON();
+
+    // Fill the inputs
+    document.getElementById("latitude").value = coords.lat;
+    document.getElementById("longitude").value = coords.lng;
+
+    // Show popup info
     infoWindow.close();
-    // Create a new InfoWindow.
     infoWindow = new google.maps.InfoWindow({
       position: mapsMouseEvent.latLng,
+      content: `Lat: ${coords.lat}<br>Lng: ${coords.lng}`
     });
-    infoWindow.setContent(
-      JSON.stringify(mapsMouseEvent.latLng.toJSON(), null, 2),
-    );
     infoWindow.open(map);
   });
 }
