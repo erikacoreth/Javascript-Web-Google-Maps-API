@@ -32,3 +32,9 @@ h1 {
     100% { tranform: scale(1); }
 
 }
+
+#map {
+    height: 300px;
+    width: 100%;
+    margin-bottom: 20px;
+}
