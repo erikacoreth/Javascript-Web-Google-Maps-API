@@ -17,6 +17,6 @@ pages:
     - echo "Deploying static site to GitLab Pages"
   artifacts:
     paths:
-      - public
+      - week4/public
   only:
     - main
