@@ -1,18 +1,52 @@
-# week4
+# 🌎 Interactive Weather Map Web App  
+**JavaScript | Google Maps API | OpenWeather API**
+
+This project is a web application that displays an interactive Google Map and retrieves real-time weather data for a selected location using the OpenWeather REST API. Users can view geographic coordinates on the map and fetch current weather conditions through a button-driven interface.
+
+This project demonstrates hands-on experience with API integration, asynchronous JavaScript, DOM manipulation, and web application architecture.
+
+---
+
+## 🚀 Features
+
+- Interactive map using the Google Maps JavaScript API  
+- Marker placement with latitude and longitude  
+- Real-time weather lookup using the OpenWeather REST API  
+- Asynchronous API calls with `fetch` and `async/await`  
+- Dynamic HTML rendering of weather data  
+- Event-driven UI with button click listeners  
+
+---
+
+## 🛠️ Technologies Used
+
+- JavaScript (ES6+)  
+- HTML / CSS  
+- Google Maps API  
+- OpenWeather API  
+- RESTful API integration  
+- Git / GitHub version control  
+
+---
+
+## 🧠 What I Learned
+
+- How to authenticate and configure third-party APIs  
+- Making asynchronous REST calls and parsing JSON responses  
+- Updating the DOM dynamically based on API data  
+- Handling user interaction with event listeners  
+- Managing API keys and environment configuration  
+- Structuring a web project and deploying a public-facing site  
 
 
-## Complete all tasks. 
+---
 
-Task 1-7 should be closed out with a commit.
-Task 8-10 can be closed out manually if needed.
+## 📂 Project Progression
 
-You will have three (or more) files in this project.  An HTML file, a CSS file, and at least one javascript file.  You can use multiple javascript files but you must make sure they run in the correct order.  
+This project was later expanded into:
 
-This will be vanilla javacript.  No Frameworks, build or bundle tools!! (That will be next week!)
+- A Native iOS app using Swift and MapKit  
+- A Hybrid Mobile App using React Native and Expo with the same Google Maps and OpenWeather APIs  
 
-Some of you who have used javascript before will feel right at home.  If you have not used javascript before make sure you are looking at all the resources and definitely come to office hours for help.
-
-# Use best practices.
-Create a feature branch to work on your code.
-Make small commits and be sure to close out your task with the appropriate commit message.
+This progression demonstrates the same system implemented across Web, Native Mobile, and Cross-Platform Mobile environments.
 
